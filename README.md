@@ -56,7 +56,7 @@ Based on that, a density-based rule was designed to replace ETSI's CBR-based one
 | 172 ≤ ρ < 193 | 0.006 | 166 ms |
 | 193 ≤ ρ | 0.003 | 333 ms |
 
-Run in the simulator, this rule reproduces the DRL model's PDR curve. At the 90% target it holds PDR at or above 90% up to 200 veh/km, where ETSI's DCC drops below it at about 175 veh/km. Above 240 veh/km it delivers 2 to 3 percentage points more than ETSI.
+Run in the simulator, this rule reproduces the DRL model's PDR curve. At 200 veh/km it reached 90.4% PDR, against 87.5% for ETSI's DCC. Above 240 veh/km it delivers 2 to 3 percentage points more than ETSI.
 
 The thesis concludes that DRL can be used to find an improved DCC algorithm, not only to serve as one.
 
